@@ -22,6 +22,35 @@ export type ProductGame = {
 /** 作品页目录：最新在前 */
 export const productCatalog: ProductGame[] = [
   {
+    id: 'cake-shop',
+    title: '三刀切糕铺',
+    subtitle: 'Three Cuts Cake Shop',
+    cover: '/images/games/cake-shop/logo.png',
+    url: 'https://tap.cn/nZQO89gS',
+    appId: 1033955,
+    tagline: '精准切割 · 小摊经营',
+    description:
+      '《三刀切糕铺》是一款融合精准切割与小摊经营的休闲游戏。在热闹的巴扎支起糕铺，按顾客预算，凭眼力与手感在三刀之内切出恰好的分量——切少了少收钱，切多了可就白送啦！解锁多种口味，巧卖边角料，升级刀具与摊位设施，在七日挑战和无尽模式中积攒口碑，争做巴扎里的切糕高手。',
+    systems: [
+      '按顾客预算在三刀内切出恰好分量',
+      '解锁多种口味，巧卖边角料积攒口碑',
+      '升级刀具与摊位，提升切糕手感',
+      '七日挑战与无尽模式，争做切糕高手'
+    ],
+    images: [
+      { title: '游戏 Banner', image: '/images/games/cake-shop/banner.png', portrait: false },
+      { title: '开始菜单', image: '/images/games/cake-shop/01.png', portrait: true },
+      { title: '完美成交', image: '/images/games/cake-shop/02.png', portrait: true },
+      { title: '按预算切糕', image: '/images/games/cake-shop/03.png', portrait: true },
+      { title: '打赌结算', image: '/images/games/cake-shop/04.png', portrait: true },
+      { title: '流浪猫事件', image: '/images/games/cake-shop/05.png', portrait: true },
+      { title: '今日账本', image: '/images/games/cake-shop/06.png', portrait: true },
+      { title: '进货添置', image: '/images/games/cake-shop/07.png', portrait: true },
+      { title: '刀具升级', image: '/images/games/cake-shop/08.png', portrait: true }
+    ],
+    videoUrl: '/video/cake-shop.mp4'
+  },
+  {
     id: 'escape-ascent',
     title: '逃出升天',
     subtitle: 'Escape to Survival',

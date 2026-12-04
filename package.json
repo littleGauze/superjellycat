@@ -8,9 +8,9 @@
   },
   "scripts": {
     "predev": "node scripts/copy-assets.js && node scripts/fetch-taptap-stats.js",
-    "dev": "npm run predev && vite",
+    "dev": "vite",
     "prebuild": "node scripts/copy-assets.js && node scripts/fetch-taptap-stats.js",
-    "build": "npm run prebuild && vite build",
+    "build": "vite build",
     "build:check": "npm run prebuild && vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit",

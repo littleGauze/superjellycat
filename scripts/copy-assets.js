@@ -84,6 +84,11 @@ const assetMappings = [
     src: 'src/assets/images/games/escape-ascent',
     dest: 'public/images/games/escape-ascent'
   },
+  // 三刀切糕铺图片
+  {
+    src: 'src/assets/images/games/cake-shop',
+    dest: 'public/images/games/cake-shop'
+  },
 
   // 异界钓鱼佬图片
   {
