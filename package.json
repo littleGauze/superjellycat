@@ -7,14 +7,13 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "predev": "node scripts/copy-assets.js && node scripts/fetch-taptap-stats.js",
+    "predev": "node scripts/fetch-taptap-stats.js",
     "dev": "vite",
-    "prebuild": "node scripts/copy-assets.js && node scripts/fetch-taptap-stats.js",
+    "prebuild": "node scripts/fetch-taptap-stats.js",
     "build": "vite build",
     "build:check": "npm run prebuild && vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit",
-    "copy-assets": "node scripts/copy-assets.js",
     "fetch-taptap-stats": "node scripts/fetch-taptap-stats.js"
   },
   "dependencies": {
