@@ -89,6 +89,11 @@ const assetMappings = [
     src: 'src/assets/images/games/cake-shop',
     dest: 'public/images/games/cake-shop'
   },
+  // 别惹这只小猪图片
+  {
+    src: 'src/assets/images/games/piggy-brawl',
+    dest: 'public/images/games/piggy-brawl'
+  },
 
   // 异界钓鱼佬图片
   {

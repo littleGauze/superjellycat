@@ -14,6 +14,7 @@ const TAP_XUA = encodeURIComponent(
 
 /** 与 src/data/games.ts 保持同步 */
 const games = [
+  { id: 'piggy-brawl', appId: 1069208, title: '别惹这只小猪' },
   { id: 'cake-shop', appId: 1033955, title: '三刀切糕铺' },
   { id: 'escape-ascent', appId: 1046822, title: '逃出升天' },
   { id: 'water-catch', appId: 1002320, title: '全民接水挑战' },

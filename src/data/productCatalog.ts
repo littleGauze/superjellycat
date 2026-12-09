@@ -22,6 +22,37 @@ export type ProductGame = {
 /** 作品页目录：最新在前 */
 export const productCatalog: ProductGame[] = [
   {
+    id: 'piggy-brawl',
+    title: '别惹这只小猪',
+    subtitle: 'Piggy Brawl',
+    cover: '/images/games/piggy-brawl/logo.png',
+    url: 'https://tap.cn/hd7uRnGB',
+    appId: 1069208,
+    tagline: '像素街机 · 动作格斗',
+    description:
+      '《别惹这只小猪》是一款快节奏的像素街机动作游戏。狼群从左右两边和头顶扑来，看准时机左右出拳、跳踢、下蹲，把飞刀一拳打回去，再抄起空投里的平底锅敲飞一排狼。从猪小拳的旋风拳，到鸡哥的篮球风暴、马哥的闪电五连鞭和强哥的双管齐发，四位农场好汉各有绝活。迎战狼外婆、拖拉机狼等四大首领，攒积分解锁新角色，把你的最高分打上排行榜！',
+    systems: [
+      '左右出拳、跳踢、下蹲，一拳打回飞刀',
+      '空投平底锅等武器助阵，横扫狼群',
+      '四位农场好汉各有绝活，攒积分解锁',
+      '迎战狼外婆、拖拉机狼等四大首领冲榜'
+    ],
+    images: [
+      { title: '游戏 Banner', image: '/images/games/piggy-brawl/banner.png', portrait: false },
+      { title: '游戏截图 01', image: '/images/games/piggy-brawl/01.png', portrait: false },
+      { title: '游戏截图 02', image: '/images/games/piggy-brawl/02.png', portrait: false },
+      { title: '游戏截图 03', image: '/images/games/piggy-brawl/03.png', portrait: false },
+      { title: '游戏截图 04', image: '/images/games/piggy-brawl/04.png', portrait: false },
+      { title: '游戏截图 05', image: '/images/games/piggy-brawl/05.png', portrait: false },
+      { title: '游戏截图 06', image: '/images/games/piggy-brawl/06.png', portrait: false },
+      { title: '游戏截图 07', image: '/images/games/piggy-brawl/07.png', portrait: false },
+      { title: '游戏截图 08', image: '/images/games/piggy-brawl/08.png', portrait: false },
+      { title: '游戏截图 09', image: '/images/games/piggy-brawl/09.png', portrait: false },
+      { title: '游戏截图 10', image: '/images/games/piggy-brawl/10.png', portrait: false }
+    ],
+    videoUrl: '/video/piggy-brawl.mp4'
+  },
+  {
     id: 'cake-shop',
     title: '三刀切糕铺',
     subtitle: 'Three Cuts Cake Shop',
