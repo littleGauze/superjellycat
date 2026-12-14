@@ -5,8 +5,8 @@
       <!-- 游戏Banner背景 -->
       <div class="absolute inset-0">
         <img
-          src="/images/games/piggy-brawl/banner.png"
-          alt="别惹这只小猪游戏背景"
+          src="/images/games/broken-taxi/banner.png"
+          alt="开局一辆破出租游戏背景"
           class="w-full h-full object-cover"
         >
         <!-- 渐变遮罩 -->
@@ -38,16 +38,16 @@
             <!-- 游戏标题 -->
             <div class="space-y-3 text-center lg:text-left">
               <div class="flex items-center justify-center lg:justify-start space-x-4">
-                <div class="w-16 h-16 rounded-xl overflow-hidden bg-pink-500/20 border border-pink-300/30">
+                <div class="w-16 h-16 rounded-xl overflow-hidden bg-amber-500/20 border border-amber-300/30">
                   <img
-                    src="/images/games/piggy-brawl/logo.png"
-                    alt="别惹这只小猪logo"
+                    src="/images/games/broken-taxi/logo.png"
+                    alt="开局一辆破出租logo"
                     class="w-full h-full object-cover"
                   >
                 </div>
                 <div>
-                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-display font-bold gradient-text">别惹这只小猪</h2>
-                  <p class="text-lg lg:text-xl text-white font-medium" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">Piggy Brawl</p>
+                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-display font-bold gradient-text">开局一辆破出租</h2>
+                  <p class="text-lg lg:text-xl text-white font-medium" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">Start with a Broken Taxi</p>
                 </div>
               </div>
 
@@ -59,11 +59,11 @@
                 <!-- 多平台发布标签 -->
                 <div class="flex gap-2 flex-wrap">
                   <a
-                    :href="piggyBrawlTapTapUrl || undefined"
-                    :target="piggyBrawlTapTapUrl ? '_blank' : undefined"
-                    :rel="piggyBrawlTapTapUrl ? 'noopener noreferrer' : undefined"
+                    :href="brokenTaxiTapTapUrl || undefined"
+                    :target="brokenTaxiTapTapUrl ? '_blank' : undefined"
+                    :rel="brokenTaxiTapTapUrl ? 'noopener noreferrer' : undefined"
                     class="platform-mini-btn bg-blue-500"
-                    :class="{ 'pointer-events-none opacity-60': !piggyBrawlTapTapUrl }"
+                    :class="{ 'pointer-events-none opacity-60': !brokenTaxiTapTapUrl }"
                   >
                     <span class="text-xs">TapTap</span>
                   </a>
@@ -74,16 +74,16 @@
             <!-- 游戏描述 -->
             <div class="bg-black/60 backdrop-blur-lg border border-white/20 rounded-xl p-6 shadow-2xl">
               <p class="text-base lg:text-lg text-white leading-relaxed font-medium" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.9);">
-                快节奏像素街机动作。看准时机左右出拳、跳踢、反弹飞刀，抄起平底锅横扫狼群，四位农场好汉迎战四大首领！
+                从一辆破出租起步的像素放置经营。调度车队接客送客，买断车辆、研发自动驾驶，在五座像素城市开设分公司！
               </p>
             </div>
 
             <!-- 游戏特色标签 -->
             <div class="flex flex-wrap gap-3 justify-center lg:justify-start">
-              <span class="px-4 py-2 bg-pink-500/20 text-pink-300 rounded-full text-sm backdrop-blur-sm border border-pink-500/30">像素街机</span>
-              <span class="px-4 py-2 bg-red-500/20 text-red-300 rounded-full text-sm backdrop-blur-sm border border-red-500/30">动作格斗</span>
-              <span class="px-4 py-2 bg-orange-500/20 text-orange-300 rounded-full text-sm backdrop-blur-sm border border-orange-500/30">四位好汉</span>
-              <span class="px-4 py-2 bg-yellow-500/20 text-yellow-300 rounded-full text-sm backdrop-blur-sm border border-yellow-500/30">首领挑战</span>
+              <span class="px-4 py-2 bg-amber-500/20 text-amber-300 rounded-full text-sm backdrop-blur-sm border border-amber-500/30">像素经营</span>
+              <span class="px-4 py-2 bg-sky-500/20 text-sky-300 rounded-full text-sm backdrop-blur-sm border border-sky-500/30">放置接单</span>
+              <span class="px-4 py-2 bg-orange-500/20 text-orange-300 rounded-full text-sm backdrop-blur-sm border border-orange-500/30">车队调度</span>
+              <span class="px-4 py-2 bg-yellow-500/20 text-yellow-300 rounded-full text-sm backdrop-blur-sm border border-yellow-500/30">自动驾驶</span>
             </div>
 
             <!-- 操作按钮 -->
@@ -92,8 +92,8 @@
                 了解详情
               </RouterLink>
               <a
-                v-if="piggyBrawlTapTapUrl"
-                :href="piggyBrawlTapTapUrl"
+                v-if="brokenTaxiTapTapUrl"
+                :href="brokenTaxiTapTapUrl"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn-secondary text-lg px-8 py-4 shadow-xl hover:shadow-2xl"
@@ -215,7 +215,7 @@ import { hotGames, type StudioGame } from '@/data/games'
 import { useTapTapStats } from '@/composables/useTapTapStats'
 import { formatHeatCount, formatTapScore } from '@/utils/taptap'
 
-const piggyBrawlTapTapUrl = 'https://tap.cn/hd7uRnGB'
+const brokenTaxiTapTapUrl = 'https://tap.cn/3BgoUuPJ'
 const { getStat, loading: statsLoading } = useTapTapStats(hotGames)
 
 const activeHotIndex = ref(2)

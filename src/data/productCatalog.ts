@@ -22,6 +22,35 @@ export type ProductGame = {
 /** 作品页目录：最新在前 */
 export const productCatalog: ProductGame[] = [
   {
+    id: 'broken-taxi',
+    title: '开局一辆破出租',
+    subtitle: 'Start with a Broken Taxi',
+    cover: '/images/games/broken-taxi/logo.png',
+    url: 'https://tap.cn/3BgoUuPJ',
+    appId: 1099220,
+    tagline: '像素经营 · 放置接单',
+    description:
+      '《开局一辆破出租》是一款像素风放置经营游戏。在枫叶湾，你的出租车公司从一辆靠胶带撑着的「破铜号」起步。招募司机，把车拖到有乘客等候的街区，看一辆辆像素小车穿过路口、接人、送客。遇到金色乘客就赶紧派车，攒满冲刺槽还能开启「高峰时刻」，让车费翻倍。每单车费都要分给租车公司、司机和能源商。买断车辆、换上新能源、研发自动驾驶，慢慢把更多车费留给自己。你还能在工厂里一层层叠出自己的出租车，最后造出飞过堵车长龙的悬浮的士。从海边的枫叶湾到灯火通明的霓虹城，在五座风格各异的像素城市开设分公司。上线时亲手调度，离线后车队照常接单。',
+    systems: [
+      '拖动出租车到街区接客，调度车队穿过路口',
+      '金色乘客与高峰时刻，让车费翻倍',
+      '买断车辆、新能源与自动驾驶，把车费留给自己',
+      '工厂叠车造悬浮的士，五座城市开设分公司'
+    ],
+    images: [
+      { title: '游戏 Banner', image: '/images/games/broken-taxi/banner.png', portrait: false },
+      { title: '开始菜单', image: '/images/games/broken-taxi/01.png', portrait: true },
+      { title: '城市调度', image: '/images/games/broken-taxi/02.png', portrait: true },
+      { title: '吊车码头', image: '/images/games/broken-taxi/03.png', portrait: true },
+      { title: '等级解锁', image: '/images/games/broken-taxi/04.png', portrait: true },
+      { title: '车库买断', image: '/images/games/broken-taxi/05.png', portrait: true },
+      { title: '招募司机', image: '/images/games/broken-taxi/06.png', portrait: true },
+      { title: '自动驾驶研发', image: '/images/games/broken-taxi/07.png', portrait: true },
+      { title: '司机团队', image: '/images/games/broken-taxi/08.png', portrait: true }
+    ],
+    videoUrl: '/video/broken-taxi.mp4'
+  },
+  {
     id: 'piggy-brawl',
     title: '别惹这只小猪',
     subtitle: 'Piggy Brawl',
